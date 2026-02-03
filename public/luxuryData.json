@@ -1,0 +1,110 @@
+[
+  {
+    "estate_title": "Magnificent Mansion in Beverly Hills",
+    "id": 1,
+    "segment_name": "Luxury Homes",
+    "description": "Nestled atop the hills of Beverly Hills, this magnificent mansion offers unparalleled luxury and sophistication. Spanning over 10,000 square feet of exquisitely designed living space, this estate features panoramic views of the city skyline and the Pacific Ocean. The grand foyer welcomes you with soaring ceilings and a stunning chandelier, leading to spacious living areas adorned with marble floors and intricate woodwork. The gourmet kitchen is equipped with top-of-the-line appliances and a large island, perfect for entertaining guests. The master suite boasts a private terrace, dual walk-in closets, and a lavish spa-like bathroom. Outdoor amenities include a sparkling swimming pool, lush gardens, and a fully equipped outdoor kitchen. This is the epitome of California luxury living.",
+    "price": "$20,000,000",
+    "status": "Sale",
+    "area": "10,000 sq ft",
+    "location": "Beverly Hills, California",
+    "facilities": ["living room", "swimming pool", "kitchen"],
+    "image": "https://i.pinimg.com/736x/b1/61/ea/b161eaf0e4db2cce8d90a7d49e909f33.jpg"
+  },
+  {
+    "estate_title": "Prestigious Penthouse in Manhattan",
+    "id": 2,
+    "segment_name": "Luxury Apartments",
+    "description": "Situated in the heart of Manhattan, this prestigious penthouse offers unparalleled views of the iconic city skyline. Spanning over 5,000 square feet across two levels, this residence features floor-to-ceiling windows, allowing natural light to illuminate the expansive living spaces. The open-concept layout includes a chef's kitchen with state-of-the-art appliances, a formal dining area, and a spacious living room with a fireplace. The master suite occupies an entire floor and includes a private terrace, a luxurious bathroom with a soaking tub, and custom walk-in closets. Additional amenities include a media room, a wine cellar, and a private elevator. With its prime location and luxurious amenities, this penthouse epitomizes upscale city living at its finest.",
+    "price": "$15,000,000",
+    "status": "Rent",
+    "area": "5,000 sq ft",
+    "location": "Manhattan, New York",
+    "facilities": ["living room", "terrace", "wine cellar"],
+    "image": "https://www.welcome-hotels.com/site/assets/files/35059/welcome_hotel_marburg_lobby_2k.2560x1600.jpg"
+  },
+  {
+    "estate_title": "Secluded Villa in the French Riviera",
+    "id": 3,
+    "segment_name": "Luxury Villas",
+    "description": "Tucked away in a serene corner of the French Riviera, this secluded villa offers the ultimate retreat for discerning buyers. Surrounded by lush gardens and panoramic sea views, this Mediterranean-inspired estate boasts timeless elegance and modern amenities. The main residence features spacious living areas with vaulted ceilings, exposed beams, and designer finishes throughout. The gourmet kitchen is equipped with top-of-the-line appliances and a large center island, ideal for culinary enthusiasts. The master suite offers a private terrace overlooking the sea, a luxurious en-suite bathroom, and a spacious dressing room. Outdoor amenities include a heated swimming pool, a tennis court, and multiple al fresco dining areas. This villa provides the perfect blend of privacy, luxury, and natural beauty.",
+    "price": "$12,500,000",
+    "status": "Sale",
+    "area": "7,000 sq ft",
+    "location": "French Riviera, France",
+    "facilities": ["swimming pool", "tennis court", "garden"],
+    "image": "https://static.wixstatic.com/media/6d1d51_bfe9e3738f8a421580dd3ad8e0175aa9~mv2.jpg/v1/fill/w_602,h_480,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/Villas%20for%20Rent%20in%20Cap%20Ferrat%20_%20Cap%20Ferrat%20Villas.jpg"
+  },
+  {
+    "estate_title": "Exquisite Estate in Aspen",
+    "id": 4,
+    "segment_name": "Luxury Homes",
+    "description": "Located in the prestigious community of Aspen, this exquisite estate offers unparalleled luxury in a breathtaking mountain setting. Designed with meticulous attention to detail, this home features handcrafted finishes, soaring ceilings, and expansive windows that frame picturesque views of the surrounding peaks. The main residence boasts a grand living room with a stone fireplace, a gourmet kitchen with custom cabinetry, and a formal dining room with seating for twelve. The master suite is a true sanctuary, complete with a private terrace, a spa-like bathroom, and a spacious walk-in closet. Outdoor amenities include a heated infinity pool, a hot tub, and a fire pit, perfect for enjoying the crisp mountain air year-round. With its prime location and world-class amenities, this estate epitomizes luxury mountain living at its finest.",
+    "price": "$18,000,000",
+    "status": "Sale",
+    "area": "8,500 sq ft",
+    "location": "Aspen, Colorado",
+    "facilities": ["living room", "infinity pool", "hot tub"],
+    "image": "https://gallery.streamlinevrs.com/units-gallery/00/0B/9B/image_164724989.jpeg"
+  },
+  {
+    "estate_title": "Luxurious Loft in SoHo",
+    "id": 5,
+    "segment_name": "Luxury Apartments",
+    "description": "Situated in the heart of SoHo, this luxurious loft offers a rare opportunity to own a piece of Manhattan's most vibrant neighborhood. Spanning over 3,000 square feet, this loft features soaring ceilings, exposed brick walls, and hardwood floors throughout. The open-concept layout includes a chef's kitchen with stainless steel appliances, a spacious dining area, and a sunlit living room with oversized windows. The master suite is a tranquil retreat, complete with a spa-like bathroom and a walk-in closet. Additional features include a home office, a private terrace, and in-unit laundry. With its prime location and sophisticated design, this loft represents the epitome of downtown luxury living.",
+    "price": "$6,500,000",
+    "status": "Sale",
+    "area": "3,000 sq ft",
+    "location": "SoHo, New York",
+    "facilities": ["living room", "terrace", "home office"],
+    "image": "https://www.e-architect.com/wp-content/uploads/2021/12/soho-loft-new-york-city-d161221-d3.jpg"
+  },
+  {
+    "estate_title": "Exclusive Estate in Malibu",
+    "id": 6,
+    "segment_name": "Luxury Homes",
+    "description": "Perched above the cliffs of Malibu, this exclusive estate offers breathtaking ocean views and unparalleled privacy. Designed by renowned architect Richard Landry, this contemporary masterpiece boasts clean lines, soaring ceilings, and seamless indoor-outdoor living spaces. The main residence features a gourmet kitchen with Miele appliances, a formal dining room with a temperature-controlled wine cellar, and a spacious living room with a fireplace. The master suite occupies an entire wing and includes a private terrace, a luxurious bathroom, and dual walk-in closets. Outdoor amenities include a infinity-edge pool, a spa, and a covered cabana with a fireplace, perfect for alfresco entertaining year-round. With its prime location and world-class amenities, this estate represents the pinnacle of Malibu luxury living.",
+    "price": "$25,000,000",
+    "status": "Sale",
+    "area": "12,000 sq ft",
+    "location": "Malibu, California",
+    "facilities": ["living room", "infinity pool", "spa"],
+    "image": "https://images.mansionglobal.com/im-252858/?size=0&width=1280"
+  },
+  {
+    "estate_title": "Luxury Chalet in Swiss Alps",
+    "id": 7,
+    "segment_name": "Luxury Chalets",
+    "description": "Escape to the breathtaking beauty of the Swiss Alps with this luxurious chalet nestled in the heart of Verbier. Offering unparalleled views of the surrounding peaks, this mountain retreat features rustic-chic design elements and modern amenities. The main living area boasts vaulted ceilings, exposed wooden beams, and a cozy fireplace, creating a warm and inviting atmosphere. The gourmet kitchen is equipped with professional-grade appliances and a spacious island, perfect for hosting apres-ski gatherings. The master suite offers panoramic views, a luxurious en-suite bathroom, and a private balcony. Additional amenities include a sauna, a home theater, and a ski room with direct access to the slopes. With its prime location and world-class amenities, this chalet is the ultimate alpine escape.",
+    "price": "$10,000,000",
+    "status": "Rent",
+    "area": "6,000 sq ft",
+    "location": "Verbier, Swiss Alps",
+    "facilities": ["living room", "sauna", "home theater"],
+    "image": "https://lid.zoocdn.com/645/430/6172887a84ab844560ebe5c81efb29408be24906.jpg"
+  },
+  {
+    "estate_title": "Stunning Villa in Santorini",
+    "id": 8,
+    "segment_name": "Luxury Villas",
+    "description": "Indulge in the splendor of Santorini with this stunning villa perched on the cliffs of Oia. Offering panoramic views of the azure Aegean Sea and the iconic caldera, this villa features traditional Cycladic architecture and modern amenities. The main living area is adorned with whitewashed walls, vaulted ceilings, and minimalist decor, creating a serene and elegant ambiance. The gourmet kitchen is equipped with high-end appliances and a spacious dining area, perfect for entertaining guests. The master suite offers a private balcony overlooking the sea, a luxurious bathroom, and a cozy sitting area. Outdoor amenities include a private infinity pool, a sun terrace, and a covered dining area, ideal for soaking in the Mediterranean sun in style. With its prime location and luxurious amenities, this villa is the epitome of Greek island living.",
+    "price": "$7,500,000",
+    "status": "Sale",
+    "area": "4,000 sq ft",
+    "location": "Santorini, Greece",
+    "facilities": ["infinity pool", "terrace", "dining area"],
+    "image": "https://www.resorts-villas.com/imagebank/etheras-villa0280842_xl.jpg"
+  },
+  {
+    "estate_title": "Penthouse in Dubai",
+    "id": 9,
+    "segment_name": "Luxury Apartments",
+    "description": "Experience luxury living at its finest with this modern penthouse located in the heart of Dubai's bustling downtown district. Boasting panoramic views of the city skyline and the Arabian Gulf, this penthouse features sleek and contemporary design elements. The spacious living area is bathed in natural light and offers seamless indoor-outdoor living with floor-to-ceiling windows and a private terrace. The gourmet kitchen is equipped with state-of-the-art appliances and a large center island, perfect for culinary enthusiasts. The master suite is a serene retreat, complete with a spa-like bathroom and a walk-in closet. Additional amenities include a home automation system, a gym, and concierge services. With its prime location and world-class amenities, this penthouse offers the ultimate urban oasis.",
+    "price": "$9,000,000",
+    "status": "Rent",
+    "area": "4,500 sq ft",
+    "location": "Dubai, United Arab Emirates",
+    "facilities": ["living room", "terrace", "gym"],
+    "image": "https://media.self.com/photos/630635c30b7f36ce816f374a/4:3/w_2560%2Cc_limit/DAB03919-10470989.jpg"
+  }
+]

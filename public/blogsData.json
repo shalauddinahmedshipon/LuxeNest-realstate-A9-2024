@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "views":5.6,
+    "image": "https://www.luxurypresence.com/wp-content/uploads/2022/09/blog-01-1-1200x720.jpg",
+    "date": "April 14, 2024",
+    "title": "Unveiling the Timeless Elegance: A Historic Mansion Renovation",
+    "description": "Nestled amidst lush gardens and towering trees, this historic mansion stands as a testament to timeless elegance and architectural grandeur. Originally constructed in the early 20th century by renowned architect Edward Pembroke, this exquisite estate has recently undergone a meticulous renovation, seamlessly blending its rich heritage with modern amenities and luxurious comforts."
+  },
+  {
+    "views":4.5,
+    "id": 2,
+    "image": "https://www.mirrealestate.com/blog/wp-content/uploads/2024/03/Real-Estate-Market.jpg",
+    "date": "May 12, 2024",
+    "title": "Captivating Coastal Retreats: Luxury Living by the Sea",
+    "description": "Imagine waking up to the sound of gentle waves lapping against the shore, with panoramic views of the azure sea stretching as far as the eye can see. In our latest blog post, we explore the allure of coastal retreats, showcasing a selection of breathtaking properties that offer the ultimate in luxury living by the sea."
+  },
+  { "views":3.7,
+    "id": 3,
+    "image": "https://www.mirrealestate.com/blog/wp-content/uploads/2024/01/Urban-Living.jpg",
+    "date": "Feb 10, 2022",
+    "title": "Modern Marvels: Architectural Masterpieces of Contemporary Design",
+    "description": "Step into the world of architectural innovation and contemporary design with our latest blog post, where we showcase a collection of modern marvels that redefine luxury living. From sleek minimalist villas to cutting-edge urban penthouses, these architectural masterpieces push the boundaries of design and offer a glimpse into the future of luxury real estate."
+  },
+  { "views":6.8,
+    "id": 4,
+    "image": "https://www.mirrealestate.com/blog/wp-content/uploads/2024/01/Real-Estate-Trends.jpg",
+    "date": "Jun 8, 2024",
+    "title": "The Art of Interior Design: Elevating Luxury Living Spaces",
+    "description": "Luxury is not just about grandeur; it's about attention to detail, craftsmanship, and exquisite design. In our latest blog post, we delve into the art of interior design, exploring how expertly curated spaces can elevate the luxury living experience. From opulent furnishings to bespoke finishes, these interiors are a testament to the harmonious fusion of style and comfort."
+  },
+  { "views":5.2,
+    "id": 5,
+    "image": "https://www.mirrealestate.com/blog/wp-content/uploads/2023/08/Commercial-Property.jpg",
+    "date": "April 6, 2024",
+    "title": "Serenity in the Sky: Luxurious Urban Penthouse Living",
+    "description": "Experience the epitome of urban luxury living with our latest blog post, where we explore the allure of luxurious penthouses that offer a serene retreat amidst the hustle and bustle of the city. Perched high above the skyline, these exclusive residences boast unparalleled views, impeccable design, and a host of amenities that redefine city living."
+  },
+  { "views":1.7,
+    "id": 6,
+    "image": "https://assets.inman.com/wp-content/uploads/2023/07/summer-cooldown-FL-450x253.png",
+    "date": "April 4, 2024",
+    "title": "Preserving Legacy: Restoring Historic Estates for Modern Living",
+    "description": "History meets luxury in our latest blog post, where we celebrate the art of preserving legacy through the restoration of historic estates. From stately manors to centuries-old castles, these architectural treasures have been lovingly restored to their former glory, offering a glimpse into the past while providing all the comforts of modern living."
+  },
+  {  "views":2.3,
+    "id": 7,
+    "image": "https://thecontentpanel.com/wp-content/uploads/2020/04/high-angle-shot-of-suburban-neighborhood-1546168-1024x576.jpg",
+    "date": "April 4, 2024",
+    "title": "Preserving Legacy: Restoring Historic Estates for Modern Living",
+    "description": "History meets luxury in our latest blog post, where we celebrate the art of preserving legacy through the restoration of historic estates. From stately manors to centuries-old castles, these architectural treasures have been lovingly restored to their former glory, offering a glimpse into the past while providing all the comforts of modern living."
+  },
+  { "views":7.7,
+    "id": 8,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuEJrMyWjONK2wzdxFkC5Kxx_IfOC3ngWpKA&s",
+    "date": "Dec 4, 2021",
+    "title": "Preserving Legacy: Restoring Historic Estates for Modern Living",
+    "description": "History meets luxury in our latest blog post, where we celebrate the art of preserving legacy through the restoration of historic estates. From stately manors to centuries-old castles, these architectural treasures have been lovingly restored to their former glory, offering a glimpse into the past while providing all the comforts of modern living."
+  },
+  { "views":4.3,
+    "id": 9,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQquBAjT59EBfC9TtH5EZRKC99sd-6GFwMHBg&s",
+    "date": "Oct 3, 2020",
+    "title": "Preserving Legacy: Restoring Historic Estates for Modern Living",
+    "description": "History meets luxury in our latest blog post, where we celebrate the art of preserving legacy through the restoration of historic estates. From stately manors to centuries-old castles, these architectural treasures have been lovingly restored to their former glory, offering a glimpse into the past while providing all the comforts of modern living."
+  }
+]
